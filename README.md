@@ -9,7 +9,7 @@ Paper: *to be added when available (title, DOI).* Version of this repository: *t
 The numbers below are from the development set (29 studies, 2,188 verified binders) unless stated otherwise. Within-study AUROC is the row-weighted mean of per-study AUROCs on the same rows as the pooled AUROC.
 
 1. **Proteome dissimilarity is predictive only when studies are pooled.** Its AUROC is 0.624 pooled and 0.502 within studies. A score that used only the mean proteome dissimilarity of each row's study gave a pooled AUROC of 0.645, so the pooled signal can come from study composition.
-2. **MHCflurry-2.0 presentation scores keep a within-study signal.** AUROC 0.673, which is +0.171 over proteome dissimilarity in 24 of 29 studies. On the six frozen held-out studies it is 0.575, which is too few studies to confirm the direction.
+2. **MHCflurry-2.0 presentation scores keep a within-study signal.** Within-study AUROC is 0.673, which is 0.171 above proteome dissimilarity (row-weighted), and MHCflurry-2.0 is higher in 24 of the 29 studies. On the six frozen held-out studies it is 0.575, which is too few studies to confirm the direction.
 3. **No exposure-specific gain was found.** Adding the exposure model changed the within-study AUROC by +0.0123 (95% CI -0.0038 to +0.0305), and a position-shuffled exposure changed it by +0.0136. The paired difference between true and shuffled exposure was -0.0013 (-0.0109 to +0.0088). This covers this exposure model and design only. It does not rule out a role for exposure in T-cell recognition.
 
 Among six single-substitution variants on paired mutant and wild-type peptides, one was positive (+0.0071 AUROC; familywise-adjusted one-sided P = 0.042; the simultaneous 95% interval includes zero). Treat it as exploratory.
@@ -23,7 +23,7 @@ Among six single-substitution variants on paired mutant and wild-type peptides, 
 | `03_results/` | Result tables and master summaries |
 | `04_code/pipeline/` | Analysis scripts and `RUN_ORDER.md` |
 | `04_code/figures/` | Figure scripts |
-| `04_code/utils/` | Checks, controls and one-off patch scripts |
+| `04_code/utils/` | Checks, controls and sensitivity analyses |
 | `04_code/weights/` | Frozen Stage-A exposure model (SHA-256 `e4c45f98c165d5285b7efff24d9ee2af5bf83af8a0b9ecc28ed928b17d2e9f1f`; check with `04_code/utils/check_stageA_weights.py`) |
 
 Some file and column names use earlier terms: "foreignness" means proteome dissimilarity, "host" means MHCflurry presentation, and "rung" means a step of the nine-step model series. They are kept so that scripts and result files match.

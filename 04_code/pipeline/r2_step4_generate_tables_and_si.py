@@ -228,7 +228,7 @@ def build_supplementary_information() -> None:
         si.append(f"{tex_esc(r['Assay_Layer'])} & {tex_esc(r['Structural_Zone'])} & {str(r['Is_Redox_RNS_Family'])} & {int(r['N_Pairs'])} ({int(r['N_WT_Positive'])}) & {int(r['N_Abrogated_WTpos_to_PTMneg'])} & {r['Abrogation_Rate_Given_WTpos']:.4f} \\\\")
     si.append(r"\midrule \multicolumn{6}{l}{\textbf{Paired Within-Study Statistical Power Bounds (Baseline AUROC = 0.673, $\pi = 0.35$, $r = 0.92$, $\alpha = 0.05$)}} \\ \midrule")
     for _, r in df_pwr[(df_pwr["Score_Correlation_r"] == 0.92) & (df_pwr["Prevalence_pi"] == 0.35)].iterrows():
-        si.append(f"Target $\\Delta$AUROC = +{r['Target_Delta_AUROC']:.3f} & Power@$N$=1,259: {r['Power_at_N1259']*100:.1f}\\% & Power@$N$=2,188: {r['Power_at_N2188']*100:.1f}\\% & \multicolumn{{3}}{{c}}{{Required $N_{{80\\%}} = {int(r['Required_N_for_80pct_Power']):,d}$}} \\\\")
+        si.append(f"Target $\\Delta$AUROC = +{r['Target_Delta_AUROC']:.3f} & Power@$N$=1,259: {r['Power_at_N1259']*100:.1f}\\% & Power@$N$=2,188: {r['Power_at_N2188']*100:.1f}\\% & \\multicolumn{{3}}{{c}}{{Required $N_{{80\\%}} = {int(r['Required_N_for_80pct_Power']):,d}$}} \\\\")
     si.extend([r"\bottomrule\end{tabular}\end{table}"])
 
     # Table S7: ELIXIR DOME-ML Checklist
