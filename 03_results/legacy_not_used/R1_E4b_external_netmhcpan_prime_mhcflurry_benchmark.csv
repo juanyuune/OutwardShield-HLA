@@ -1,0 +1,6 @@
+External_Cohort,Host_Independent_Gate,N_Binders,N_Positives,Host_Predictor,Host_Only_AUROC,CompLen_Foreign_Only_AUROC,Host_Plus_OutwardShield_AUROC,Delta_AUROC,Delta_AUROC_CI95,P_AUROC,Host_Only_AUPRC,Host_Plus_OutwardShield_AUPRC
+External_EBV_StrongBinders_Rank_le_0.5pct,flurry-f>=0.995 (%Rank<=0.5%),2289,63,NetMHCpan-4.1 EL,0.6455,0.5148,0.6481,0.0026,-0.0176..+0.0261,0.804,0.0607,0.0604
+External_EBV_StrongBinders_Rank_le_0.5pct,flurry-f>=0.995 (%Rank<=0.5%),2289,63,PRIME-2.0 (TCR Immunogenicity),0.6848,0.5148,0.6674,-0.0174,-0.0508..+0.0133,0.264,0.0758,0.0726
+External_EBV_StrongBinders_Rank_le_0.5pct,flurry-f>=0.995 (%Rank<=0.5%),2289,63,MixMHCpred-2.2,0.6893,0.5148,0.6869,-0.0025,-0.0297..+0.0217,0.848,0.0592,0.0613
+External_EBV_StrongBinders_Rank_le_0.5pct,netmhc>=0.995 (%Rank<=0.5%),2305,59,MHCflurry-2.0 Presentation,0.689,0.5595,0.6674,-0.0215,-0.0414..-0.0014,0.038,0.0764,0.0765
+External_EBV_StrongBinders_Rank_le_0.5pct,flurry-f>=0.995 (%Rank<=0.5%),2289,63,Official MIT MUNIS (2025),0.749,0.5148,0.7454,-0.0036,-0.0212..+0.0156,0.716,0.1222,0.0918

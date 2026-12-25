@@ -1,0 +1,7 @@
+variant,tier,K,n,fore_pooled,fore_within,flurry_pooled,flurry_within,gap
+A row-level,K29,29,2188,0.624,0.502,0.644,0.673,0.171
+A row-level,K13,13,1259,0.546,0.502,0.631,0.673,0.171
+B one row per study-allele-peptide,K29,16,1247,0.602,0.484,0.668,0.682,0.198
+B one row per study-allele-peptide,K13,8,758,0.558,0.502,0.655,0.687,0.185
+C drop conflicting pairs,K29,22,1736,0.627,0.492,0.655,0.659,0.167
+C drop conflicting pairs,K13,10,1027,0.555,0.496,0.622,0.671,0.176

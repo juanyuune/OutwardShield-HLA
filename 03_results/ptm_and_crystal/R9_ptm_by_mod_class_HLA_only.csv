@@ -1,0 +1,11 @@
+Modification_Type,Is_Redox_RNS,Bulge_WTpos_Pairs,Bulge_Lost_TCell,Bulge_Unique_PMIDs,AnchorAux_WTpos_Pairs,AnchorAux_Lost_TCell
+Main chain modification,False,8,3,2,10,0
+Deamidation|DEAM,False,8,1,2,6,0
+Citrullination|CITR,False,7,1,2,2,1
+2-aminoisobutiric acid,False,5,2,1,11,0
+Other,False,2,2,2,1,0
+D-aminoacid,False,2,1,1,0,0
+Glycosylation,False,2,0,1,0,0
+Norleucine substitution,False,0,0,0,3,0
+Methylation|METH,False,0,0,0,1,0
+Pyrrolidone carboxylic acid|PYRE,False,0,0,0,1,0

@@ -1,0 +1,17 @@
+tier,score,within_study_auroc
+K29,host_only_pres_logit,0.6731
+K29,r3_no_exposure_pep_logit,0.6061
+K29,r4_true_stageA_pep_logit,0.6185
+K29,r4_fixed_position_pep_logit,0.6065
+K29,r4_shuffled_exposure_pep_logit,0.6197
+K29,r4_inverted_exposure_pep_logit,0.6055
+K29,mhcflurry_presentation,0.6731
+K29,foreignness_b62,0.5022
+K13,host_only_pres_logit,0.6732
+K13,r3_no_exposure_pep_logit,0.5981
+K13,r4_true_stageA_pep_logit,0.6095
+K13,r4_fixed_position_pep_logit,0.6017
+K13,r4_shuffled_exposure_pep_logit,0.6131
+K13,r4_inverted_exposure_pep_logit,0.6037
+K13,mhcflurry_presentation,0.6732
+K13,foreignness_b62,0.5025

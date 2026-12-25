@@ -1,0 +1,16 @@
+floor,K,n,score,within_study_auroc
+"(20,5)",2,96,host_only_pres_logit,0.5969
+"(20,5)",2,96,r3_no_exposure_pep_logit,0.5707
+"(20,5)",2,96,r4_true_stageA_pep_logit,0.5646
+"(20,5)",2,96,mhcflurry_presentation,0.5969
+"(20,5)",2,96,foreignness_b62,0.4343
+"(10,3)",9,197,host_only_pres_logit,0.5718
+"(10,3)",9,197,r3_no_exposure_pep_logit,0.5699
+"(10,3)",9,197,r4_true_stageA_pep_logit,0.5592
+"(10,3)",9,197,mhcflurry_presentation,0.5718
+"(10,3)",9,197,foreignness_b62,0.4515
+"(10,2)",10,212,host_only_pres_logit,0.6021
+"(10,2)",10,212,r3_no_exposure_pep_logit,0.5786
+"(10,2)",10,212,r4_true_stageA_pep_logit,0.5659
+"(10,2)",10,212,mhcflurry_presentation,0.6021
+"(10,2)",10,212,foreignness_b62,0.4522

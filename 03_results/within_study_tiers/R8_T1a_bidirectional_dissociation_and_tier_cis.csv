@@ -1,0 +1,13 @@
+Study_Tier,Model,K_Studies,N_Binders,SameRow_Pooled_AUROC,WithinStudy_AUROC,Delta_WS_minus_Pooled,Delta_WS_minus_Pooled_CI95,Delta_Pooled_minus_WS,Delta_Pooled_minus_WS_CI95,P_TwoSided,P_Collapse_OneSided,P_Rise_OneSided
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",Swiss-Prot Foreignness (BLOSUM62),29,2188,0.624,0.5022,-0.1217,-0.200..-0.028,0.1217,+0.028..+0.200,0.012,0.006,0.994
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",MHCflurry-2.0 Presentation,29,2188,0.6436,0.6731,0.0295,-0.019..+0.077,-0.0295,-0.077..+0.019,0.245,0.8775,0.1225
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",MHCflurry-2.0 Binding Affinity,29,2188,0.6412,0.663,0.0218,-0.028..+0.072,-0.0218,-0.072..+0.028,0.3942,0.8029,0.1971
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",Official MIT MUNIS (2025),29,2188,0.5976,0.6517,0.054,-0.004..+0.112,-0.054,-0.112..+0.004,0.0708,0.9646,0.0354
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",HLAGroove-MCNN,29,2188,0.5826,0.6117,0.0291,-0.015..+0.077,-0.0291,-0.077..+0.015,0.217,0.8915,0.1085
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",Calis TCR Propensity,29,2188,0.5452,0.5362,-0.009,-0.039..+0.023,0.009,-0.023..+0.039,0.5528,0.2764,0.7236
+"DEV_13_Large_Studies (n>=40, >=10/class)",Swiss-Prot Foreignness (BLOSUM62),13,1259,0.5461,0.5025,-0.0436,-0.092..-0.007,0.0436,+0.007..+0.092,0.0058,0.0029,0.9971
+"DEV_13_Large_Studies (n>=40, >=10/class)",MHCflurry-2.0 Presentation,13,1259,0.6313,0.6732,0.0419,+0.004..+0.086,-0.0419,-0.086..-0.004,0.0244,0.9878,0.0122
+"DEV_13_Large_Studies (n>=40, >=10/class)",MHCflurry-2.0 Binding Affinity,13,1259,0.6234,0.6479,0.0245,-0.012..+0.065,-0.0245,-0.065..+0.012,0.2334,0.8833,0.1167
+"DEV_13_Large_Studies (n>=40, >=10/class)",Official MIT MUNIS (2025),13,1259,0.5811,0.6485,0.0674,+0.002..+0.142,-0.0674,-0.142..-0.002,0.0378,0.9811,0.0189
+"DEV_13_Large_Studies (n>=40, >=10/class)",HLAGroove-MCNN,13,1259,0.5764,0.6085,0.0321,-0.012..+0.083,-0.0321,-0.083..+0.012,0.1848,0.9076,0.0924
+"DEV_13_Large_Studies (n>=40, >=10/class)",Calis TCR Propensity,13,1259,0.5335,0.5135,-0.02,-0.050..+0.004,0.02,-0.004..+0.050,0.1372,0.0686,0.9314

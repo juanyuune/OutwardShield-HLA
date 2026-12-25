@@ -1,0 +1,20 @@
+rows: 6176 | split_role counts: {'DEV_5FOLD_CV': 5407, 'HELD_OUT_STUDY_FROZEN': 769}
+development rows: 5407
+
+Stored scores (as in the benchmark file):
+  stored         29-study tier: K=29 n=2188 pooled=0.6436 within=0.6731
+  stored         13-study tier: K=13 n=1259 pooled=0.6313 within=0.6732
+
+Installed mhcflurry: 2.5.45
+unique (allele, peptide) pairs: 4858
+
+Agreement of stored vs new scores (all rows):
+  mhcflurry_affinity_nm    n=6176 spearman=1.00000 max|diff|=0.03862
+  mhcflurry_processing     n=6176 spearman=1.00000 max|diff|=0.000183
+  mhcflurry_presentation   n=6176 spearman=1.00000 max|diff|=0.0001229
+
+Development-set metrics (installed mhcflurry 2.5.45):
+  stored         29-study tier: K=29 n=2188 pooled=0.6436 within=0.6731
+  stored         13-study tier: K=13 n=1259 pooled=0.6313 within=0.6732
+  new            29-study tier: K=29 n=2188 pooled=0.6436 within=0.6731
+  new            13-study tier: K=13 n=1259 pooled=0.6313 within=0.6732

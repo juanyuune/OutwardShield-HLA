@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. The entry will be updated with the paper details when they are available."
+title: "OutwardShield-HLA: leakage-controlled, within-study evaluation of outward-facing exposure and proteome dissimilarity for predicting HLA class I T-cell responses"
+type: software
+authors:
+  - family-names: "Yuune"
+    given-names: "Juan Peter Timothy"
+    affiliation: "Department of Computer Science and Engineering, Yuan Ze University, Chung-Li 32003, Taiwan"
+  - family-names: "Le"
+    given-names: "Van The"
+    affiliation: "Graduate Program in Biomedical Informatics, Yuan Ze University, Chung-Li 32003, Taiwan"
+  - family-names: "Nguyen"
+    given-names: "Dinh-Quy"
+    affiliation: "Department of Computer Science and Engineering, Yuan Ze University, Chung-Li 32003, Taiwan"
+  - family-names: "Nguyen"
+    given-names: "Duc-Loc"
+    affiliation: "Department of Computer Science and Engineering, Yuan Ze University, Chung-Li 32003, Taiwan"
+  - family-names: "Ou"
+    given-names: "Yu-Yen"
+    affiliation: "Department of Computer Science and Engineering, and Graduate Program in Biomedical Informatics, Yuan Ze University, Chung-Li 32003, Taiwan"
+repository-code: "https://github.com/juanyuune/OutwardShield-HLA"
+license: MIT

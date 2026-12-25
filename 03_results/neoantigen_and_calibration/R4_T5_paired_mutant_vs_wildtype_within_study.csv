@@ -1,0 +1,17 @@
+Population,Total_Pairs,Total_PMIDs,Feature,Pooled_AUROC,Pooled_CI95,WithinStudy_n20_c5_AUROC,WithinStudy_n20_c5_CI95,WithinStudy_n20_K_Studies,WithinStudy_n20_N_Pairs,WithinStudy_n10_c3_AUROC,WithinStudy_n10_c3_CI95,WithinStudy_n10_K_Studies,WithinStudy_n10_N_Pairs
+All_Paired_Missense_Neoantigens,6742,234,Mutant Presentation Strength (MHCflurry-2.0),0.607,0.540..0.671,0.7108,0.581..0.789,19,4495,0.7034,0.586..0.779,33,4824
+All_Paired_Missense_Neoantigens,6742,234,"Mutant Binding Affinity (-IC50, MHCflurry-2.0)",0.6071,0.538..0.676,0.7117,0.581..0.791,19,4495,0.7038,0.583..0.781,33,4824
+All_Paired_Missense_Neoantigens,6742,234,OOF Mutant Presentation + Outward Mutation Foreignness,0.4852,0.400..0.580,0.7119,0.581..0.791,19,4495,0.7039,0.585..0.781,33,4824
+All_Paired_Missense_Neoantigens,6742,234,Differential Agretopicity (logit Mut - logit WT),0.5113,0.478..0.543,0.5299,0.494..0.566,19,4495,0.5302,0.498..0.563,33,4824
+All_Paired_Missense_Neoantigens,6742,234,Paired WT->Mut BLOSUM62 Step Foreignness (Position-Blind),0.4859,0.459..0.526,0.5191,0.458..0.581,19,4495,0.5197,0.464..0.576,33,4824
+All_Paired_Missense_Neoantigens,6742,234,Canonical Bulge x WT->Mut BLOSUM62 Foreignness,0.484,0.464..0.511,0.5479,0.500..0.590,19,4495,0.5473,0.502..0.586,33,4824
+All_Paired_Missense_Neoantigens,6742,234,Stage-A Exposure x WT->Mut BLOSUM62 Foreignness,0.4908,0.470..0.518,0.5538,0.507..0.611,19,4495,0.5527,0.508..0.603,33,4824
+All_Paired_Missense_Neoantigens,6742,234,Outward Central-Bulge Mutation Indicator (P4..P_{Omega-1}),0.4892,0.472..0.512,0.5312,0.497..0.557,19,4495,0.5311,0.498..0.557,33,4824
+Binder_Conditioned_Paired_Neoantigens_le500nM,5576,221,Mutant Presentation Strength (MHCflurry-2.0),0.6061,0.520..0.685,0.6822,0.577..0.758,16,3604,0.677,0.579..0.754,29,3848
+Binder_Conditioned_Paired_Neoantigens_le500nM,5576,221,"Mutant Binding Affinity (-IC50, MHCflurry-2.0)",0.6082,0.518..0.694,0.6865,0.579..0.763,16,3604,0.6811,0.580..0.756,29,3848
+Binder_Conditioned_Paired_Neoantigens_le500nM,5576,221,OOF Mutant Presentation + Outward Mutation Foreignness,0.522,0.410..0.644,0.6893,0.584..0.762,16,3604,0.6848,0.587..0.760,29,3848
+Binder_Conditioned_Paired_Neoantigens_le500nM,5576,221,Differential Agretopicity (logit Mut - logit WT),0.5033,0.470..0.539,0.5042,0.484..0.526,16,3604,0.5074,0.487..0.533,29,3848
+Binder_Conditioned_Paired_Neoantigens_le500nM,5576,221,Paired WT->Mut BLOSUM62 Step Foreignness (Position-Blind),0.4889,0.459..0.526,0.509,0.464..0.568,16,3604,0.5107,0.464..0.572,29,3848
+Binder_Conditioned_Paired_Neoantigens_le500nM,5576,221,Canonical Bulge x WT->Mut BLOSUM62 Foreignness,0.4931,0.476..0.517,0.5508,0.512..0.594,16,3604,0.5458,0.506..0.586,29,3848
+Binder_Conditioned_Paired_Neoantigens_le500nM,5576,221,Stage-A Exposure x WT->Mut BLOSUM62 Foreignness,0.4987,0.479..0.526,0.554,0.519..0.609,16,3604,0.5497,0.514..0.605,29,3848
+Binder_Conditioned_Paired_Neoantigens_le500nM,5576,221,Outward Central-Bulge Mutation Indicator (P4..P_{Omega-1}),0.4963,0.480..0.518,0.5383,0.507..0.572,16,3604,0.5344,0.502..0.564,29,3848

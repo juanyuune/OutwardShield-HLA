@@ -1,0 +1,17 @@
+set,tier,variant,n_studies,n_binders,change,ci_lo,ci_hi,studies_better,n_boot,seed
+Development,29 studies,True exposure,29,2188,0.0123,-0.004,0.0296,22,2000,20261222
+Development,29 studies,Fixed canonical profile,29,2188,0.0004,-0.0076,0.0086,13,2000,20261222
+Development,29 studies,Shuffled exposure,29,2188,0.0136,-0.0022,0.0305,17,2000,20261222
+Development,29 studies,Inverted exposure,29,2188,-0.0006,-0.0068,0.005,14,2000,20261222
+Development,13 studies,True exposure,13,1259,0.0114,-0.0022,0.0279,10,2000,20261222
+Development,13 studies,Fixed canonical profile,13,1259,0.0036,-0.0055,0.0129,8,2000,20261222
+Development,13 studies,Shuffled exposure,13,1259,0.015,-0.0009,0.0338,8,2000,20261222
+Development,13 studies,Inverted exposure,13,1259,0.0056,0.0014,0.0099,9,2000,20261222
+Frozen,6 studies,True exposure,6,162,-0.0187,-0.0645,0.0079,2,2000,20261222
+Frozen,6 studies,Fixed canonical profile,6,162,0.003,-0.0317,0.0242,2,2000,20261222
+Frozen,6 studies,Shuffled exposure,6,162,-0.0039,-0.0389,0.0482,1,2000,20261222
+Frozen,6 studies,Inverted exposure,6,162,-0.0006,-0.0249,0.0235,2,2000,20261222
+Frozen,10 studies,True exposure,10,212,-0.0127,-0.0617,0.0358,3,2000,20261222
+Frozen,10 studies,Fixed canonical profile,10,212,-0.0018,-0.0296,0.0169,3,2000,20261222
+Frozen,10 studies,Shuffled exposure,10,212,-0.0059,-0.0337,0.0277,2,2000,20261222
+Frozen,10 studies,Inverted exposure,10,212,0.0058,-0.0146,0.0344,3,2000,20261222

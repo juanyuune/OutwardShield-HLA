@@ -1,0 +1,6 @@
+Exposure_Variant,Description,N_Peptide_Params,Mean_Within_Cohort_AUROC,Mean_Within_Cohort_AUPRC,Mean_Within_Allele_AUROC,M7_Cytokine_AUROC,M6_Tetramer_AUROC,I2_InVivo_AUROC,LogLoss
+No_Exposure,No Exposure (Composition + Length + Host only),30,0.5796,0.6759,0.5879,0.5426,0.5993,0.5589,0.7859
+Inverted_Exposure,"Inverted Exposure (1 - Stage-A, weights buried anchors)",37,0.5718,0.6705,0.5805,0.5408,0.6012,0.5441,0.7871
+Shuffled_Exposure,Shuffled Exposure (random position permutation within peptide),37,0.5766,0.6732,0.5851,0.565,0.6083,0.5489,0.7861
+Fixed_Position,"Fixed Canonical Position (P4..P_{Omega-1}=0.46, P2/P_Omega=0.04)",37,0.581,0.6776,0.5883,0.5448,0.6023,0.5452,0.7864
+True_StageA_Exposure,True Frozen Stage-A Crystal Exposure,37,0.5769,0.6741,0.5836,0.5655,0.6014,0.5428,0.7873

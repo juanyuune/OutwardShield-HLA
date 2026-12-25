@@ -1,0 +1,581 @@
+{
+  "n_nonredundant_pmhc1_crystals": 538,
+  "n_pmhc1_residues": 5050,
+  "n_unique_hla_alleles_in_crystals": 49,
+  "n_free_pmhc1_crystals": 496,
+  "n_tcr_pmhc1_ternary_crystals": 150,
+  "n_tcr_pmhc1_residues": 1427,
+  "same_peptide_diff_allele_peptides": [
+    "AIFQSSMTK",
+    "APQPAPENAY",
+    "AQDIYRASYY",
+    "ASLNLPAVSW",
+    "CTELKLSDY",
+    "EEFGRAFSF",
+    "EENLLDFVRF",
+    "EEYLKAWTF",
+    "EEYLQAFTY",
+    "ELFSYLIEK",
+    "EPLPQGQLTAY",
+    "FEDLRVLSF",
+    "FLPSDFFPSV",
+    "GADGVGKSAL",
+    "GILGFVFTL",
+    "GRFAAAIAK",
+    "GRLNAPIKV",
+    "GRLNEPIKV",
+    "GRLNQPIKV",
+    "HLASSGHSL",
+    "HLASSGHSY",
+    "HPVAEADYFEY",
+    "HPVGDADYFEY",
+    "HPVGEADYFEY",
+    "HPVGQADYFEY",
+    "IRAAPPPLF",
+    "KAFSPEVIPMF",
+    "KRWIILGLNK",
+    "LPEPLPQGQLTAY",
+    "LRNQSVFNF",
+    "LSSPVTKSF",
+    "LSSPVTKSW",
+    "LTVQVARVW",
+    "LTVQVARVY",
+    "QASQEVKNW",
+    "QATQEVKNW",
+    "QVPLRPMTYK",
+    "RPQVPLRPM",
+    "RRKWRRWHL",
+    "RRLPIFSRL",
+    "RRRWHRWRL",
+    "RRRWRRLTV",
+    "SVLNDIFSRL",
+    "SVLNDILARL",
+    "TLTSCNTSV",
+    "TPQDLNTML",
+    "TSTLQEQIGW",
+    "TVAASGHSY",
+    "TVRASGHSY",
+    "VVVGAGGVGK"
+  ],
+  "position_contact_prior": {
+    "L8_P1": {
+      "n_crystals": 1,
+      "contact_freq_4p5A": 0.0,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 0.0,
+      "mean_frac_exposed_pmhc": 0.0853
+    },
+    "L8_P2": {
+      "n_crystals": 1,
+      "contact_freq_4p5A": 0.0,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 0.0,
+      "mean_frac_exposed_pmhc": 0.0389
+    },
+    "L8_P3": {
+      "n_crystals": 1,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 3.0,
+      "mean_frac_exposed_pmhc": 0.0157
+    },
+    "L8_P4": {
+      "n_crystals": 1,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 25.0,
+      "mean_frac_exposed_pmhc": 0.2586
+    },
+    "L8_P5": {
+      "n_crystals": 1,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 10.0,
+      "mean_frac_exposed_pmhc": 0.0521
+    },
+    "L8_P6": {
+      "n_crystals": 1,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 18.0,
+      "mean_frac_exposed_pmhc": 0.1187
+    },
+    "L8_P7": {
+      "n_crystals": 1,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 30.0,
+      "mean_frac_exposed_pmhc": 0.3318
+    },
+    "L8_P8": {
+      "n_crystals": 1,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 3.0,
+      "mean_frac_exposed_pmhc": 0.1095
+    },
+    "L9_P1": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 0.4062,
+      "sidechain_contact_freq_4p5A": 0.3958,
+      "mean_atom_contacts": 2.562,
+      "mean_frac_exposed_pmhc": 0.0733
+    },
+    "L9_P2": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 0.3125,
+      "sidechain_contact_freq_4p5A": 0.0104,
+      "mean_atom_contacts": 1.073,
+      "mean_frac_exposed_pmhc": 0.0168
+    },
+    "L9_P3": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 0.4479,
+      "sidechain_contact_freq_4p5A": 0.3854,
+      "mean_atom_contacts": 2.604,
+      "mean_frac_exposed_pmhc": 0.0402
+    },
+    "L9_P4": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 0.9688,
+      "mean_atom_contacts": 30.219,
+      "mean_frac_exposed_pmhc": 0.4235
+    },
+    "L9_P5": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 0.9375,
+      "sidechain_contact_freq_4p5A": 0.8958,
+      "mean_atom_contacts": 24.323,
+      "mean_frac_exposed_pmhc": 0.2622
+    },
+    "L9_P6": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 0.9688,
+      "sidechain_contact_freq_4p5A": 0.7604,
+      "mean_atom_contacts": 17.5,
+      "mean_frac_exposed_pmhc": 0.2604
+    },
+    "L9_P7": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 0.9479,
+      "sidechain_contact_freq_4p5A": 0.8542,
+      "mean_atom_contacts": 11.24,
+      "mean_frac_exposed_pmhc": 0.1481
+    },
+    "L9_P8": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 0.9792,
+      "sidechain_contact_freq_4p5A": 0.9688,
+      "mean_atom_contacts": 20.021,
+      "mean_frac_exposed_pmhc": 0.3029
+    },
+    "L9_P9": {
+      "n_crystals": 96,
+      "contact_freq_4p5A": 0.0417,
+      "sidechain_contact_freq_4p5A": 0.0208,
+      "mean_atom_contacts": 0.073,
+      "mean_frac_exposed_pmhc": 0.0135
+    },
+    "L10_P1": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 0.6579,
+      "sidechain_contact_freq_4p5A": 0.6579,
+      "mean_atom_contacts": 6.421,
+      "mean_frac_exposed_pmhc": 0.126
+    },
+    "L10_P2": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 0.3684,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 1.158,
+      "mean_frac_exposed_pmhc": 0.0165
+    },
+    "L10_P3": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 0.3947,
+      "sidechain_contact_freq_4p5A": 0.1842,
+      "mean_atom_contacts": 2.053,
+      "mean_frac_exposed_pmhc": 0.0224
+    },
+    "L10_P4": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 18.763,
+      "mean_frac_exposed_pmhc": 0.402
+    },
+    "L10_P5": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 0.8684,
+      "mean_atom_contacts": 22.474,
+      "mean_frac_exposed_pmhc": 0.3116
+    },
+    "L10_P6": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 0.9737,
+      "sidechain_contact_freq_4p5A": 0.9474,
+      "mean_atom_contacts": 24.211,
+      "mean_frac_exposed_pmhc": 0.2905
+    },
+    "L10_P7": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 0.7105,
+      "mean_atom_contacts": 18.895,
+      "mean_frac_exposed_pmhc": 0.2133
+    },
+    "L10_P8": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 0.7368,
+      "sidechain_contact_freq_4p5A": 0.6316,
+      "mean_atom_contacts": 8.526,
+      "mean_frac_exposed_pmhc": 0.1414
+    },
+    "L10_P9": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 0.7105,
+      "sidechain_contact_freq_4p5A": 0.7105,
+      "mean_atom_contacts": 6.789,
+      "mean_frac_exposed_pmhc": 0.2412
+    },
+    "L10_P10": {
+      "n_crystals": 38,
+      "contact_freq_4p5A": 0.0263,
+      "sidechain_contact_freq_4p5A": 0.0263,
+      "mean_atom_contacts": 0.053,
+      "mean_frac_exposed_pmhc": 0.0267
+    },
+    "L11_P1": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 0.8,
+      "sidechain_contact_freq_4p5A": 0.8,
+      "mean_atom_contacts": 2.7,
+      "mean_frac_exposed_pmhc": 0.0581
+    },
+    "L11_P2": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 0.2,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 0.2,
+      "mean_frac_exposed_pmhc": 0.011
+    },
+    "L11_P3": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 0.7,
+      "sidechain_contact_freq_4p5A": 0.7,
+      "mean_atom_contacts": 2.3,
+      "mean_frac_exposed_pmhc": 0.078
+    },
+    "L11_P4": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 13.6,
+      "mean_frac_exposed_pmhc": 0.3627
+    },
+    "L11_P5": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 0.3,
+      "mean_atom_contacts": 13.2,
+      "mean_frac_exposed_pmhc": 0.1414
+    },
+    "L11_P6": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 0.9,
+      "sidechain_contact_freq_4p5A": 0.9,
+      "mean_atom_contacts": 26.5,
+      "mean_frac_exposed_pmhc": 0.2645
+    },
+    "L11_P7": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 43.2,
+      "mean_frac_exposed_pmhc": 0.5197
+    },
+    "L11_P8": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 51.8,
+      "mean_frac_exposed_pmhc": 0.5278
+    },
+    "L11_P9": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 0.6,
+      "sidechain_contact_freq_4p5A": 0.6,
+      "mean_atom_contacts": 0.9,
+      "mean_frac_exposed_pmhc": 0.0517
+    },
+    "L11_P10": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 0.8,
+      "sidechain_contact_freq_4p5A": 0.8,
+      "mean_atom_contacts": 8.5,
+      "mean_frac_exposed_pmhc": 0.1459
+    },
+    "L11_P11": {
+      "n_crystals": 10,
+      "contact_freq_4p5A": 0.0,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 0.0,
+      "mean_frac_exposed_pmhc": 0.0043
+    },
+    "L13_P1": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.6,
+      "sidechain_contact_freq_4p5A": 0.6,
+      "mean_atom_contacts": 1.2,
+      "mean_frac_exposed_pmhc": 0.0038
+    },
+    "L13_P2": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.2,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 0.2,
+      "mean_frac_exposed_pmhc": 0.0042
+    },
+    "L13_P3": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.0,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 0.0,
+      "mean_frac_exposed_pmhc": 0.0461
+    },
+    "L13_P4": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.8,
+      "sidechain_contact_freq_4p5A": 0.8,
+      "mean_atom_contacts": 9.6,
+      "mean_frac_exposed_pmhc": 0.1124
+    },
+    "L13_P5": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 1.0,
+      "mean_atom_contacts": 25.4,
+      "mean_frac_exposed_pmhc": 0.3326
+    },
+    "L13_P6": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 1.0,
+      "sidechain_contact_freq_4p5A": 0.8,
+      "mean_atom_contacts": 28.2,
+      "mean_frac_exposed_pmhc": 0.2608
+    },
+    "L13_P7": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.8,
+      "sidechain_contact_freq_4p5A": 0.8,
+      "mean_atom_contacts": 36.6,
+      "mean_frac_exposed_pmhc": 0.6996
+    },
+    "L13_P8": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.8,
+      "sidechain_contact_freq_4p5A": 0.8,
+      "mean_atom_contacts": 19.4,
+      "mean_frac_exposed_pmhc": 0.3531
+    },
+    "L13_P9": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.8,
+      "sidechain_contact_freq_4p5A": 0.8,
+      "mean_atom_contacts": 19.2,
+      "mean_frac_exposed_pmhc": 0.524
+    },
+    "L13_P10": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.8,
+      "sidechain_contact_freq_4p5A": 0.4,
+      "mean_atom_contacts": 6.8,
+      "mean_frac_exposed_pmhc": 0.1995
+    },
+    "L13_P11": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.4,
+      "sidechain_contact_freq_4p5A": 0.2,
+      "mean_atom_contacts": 2.6,
+      "mean_frac_exposed_pmhc": 0.1438
+    },
+    "L13_P12": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.2,
+      "sidechain_contact_freq_4p5A": 0.2,
+      "mean_atom_contacts": 0.2,
+      "mean_frac_exposed_pmhc": 0.0504
+    },
+    "L13_P13": {
+      "n_crystals": 5,
+      "contact_freq_4p5A": 0.0,
+      "sidechain_contact_freq_4p5A": 0.0,
+      "mean_atom_contacts": 0.0,
+      "mean_frac_exposed_pmhc": 0.0214
+    }
+  },
+  "amino_acid_bulge_tcr_contact_stats": {
+    "A": {
+      "n_bulge_residues": 68,
+      "n_exposed_bulge": 32,
+      "contact_freq_all_bulge": 0.8382,
+      "sidechain_contact_freq_exposed": 0.9062,
+      "mean_atom_contacts_exposed": 16.25,
+      "mean_frac_exposed_bulge": 0.2324
+    },
+    "C": {
+      "n_bulge_residues": 6,
+      "n_exposed_bulge": 3,
+      "contact_freq_all_bulge": 1.0,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 12.667,
+      "mean_frac_exposed_bulge": 0.2617
+    },
+    "D": {
+      "n_bulge_residues": 37,
+      "n_exposed_bulge": 29,
+      "contact_freq_all_bulge": 0.973,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 35.0,
+      "mean_frac_exposed_bulge": 0.3507
+    },
+    "E": {
+      "n_bulge_residues": 49,
+      "n_exposed_bulge": 27,
+      "contact_freq_all_bulge": 0.9592,
+      "sidechain_contact_freq_exposed": 0.963,
+      "mean_atom_contacts_exposed": 28.222,
+      "mean_frac_exposed_bulge": 0.2421
+    },
+    "F": {
+      "n_bulge_residues": 41,
+      "n_exposed_bulge": 19,
+      "contact_freq_all_bulge": 0.9268,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 35.789,
+      "mean_frac_exposed_bulge": 0.2228
+    },
+    "G": {
+      "n_bulge_residues": 104,
+      "n_exposed_bulge": 66,
+      "contact_freq_all_bulge": 0.9038,
+      "sidechain_contact_freq_exposed": 0.9848,
+      "mean_atom_contacts_exposed": 16.879,
+      "mean_frac_exposed_bulge": 0.2751
+    },
+    "H": {
+      "n_bulge_residues": 15,
+      "n_exposed_bulge": 10,
+      "contact_freq_all_bulge": 0.8667,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 45.4,
+      "mean_frac_exposed_bulge": 0.2933
+    },
+    "I": {
+      "n_bulge_residues": 58,
+      "n_exposed_bulge": 27,
+      "contact_freq_all_bulge": 0.9828,
+      "sidechain_contact_freq_exposed": 0.963,
+      "mean_atom_contacts_exposed": 20.407,
+      "mean_frac_exposed_bulge": 0.2394
+    },
+    "K": {
+      "n_bulge_residues": 17,
+      "n_exposed_bulge": 10,
+      "contact_freq_all_bulge": 0.7647,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 38.7,
+      "mean_frac_exposed_bulge": 0.3062
+    },
+    "L": {
+      "n_bulge_residues": 75,
+      "n_exposed_bulge": 48,
+      "contact_freq_all_bulge": 0.9467,
+      "sidechain_contact_freq_exposed": 0.9792,
+      "mean_atom_contacts_exposed": 21.042,
+      "mean_frac_exposed_bulge": 0.2913
+    },
+    "M": {
+      "n_bulge_residues": 22,
+      "n_exposed_bulge": 18,
+      "contact_freq_all_bulge": 0.9545,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 34.722,
+      "mean_frac_exposed_bulge": 0.4036
+    },
+    "N": {
+      "n_bulge_residues": 25,
+      "n_exposed_bulge": 18,
+      "contact_freq_all_bulge": 0.96,
+      "sidechain_contact_freq_exposed": 0.9444,
+      "mean_atom_contacts_exposed": 25.944,
+      "mean_frac_exposed_bulge": 0.3091
+    },
+    "P": {
+      "n_bulge_residues": 63,
+      "n_exposed_bulge": 31,
+      "contact_freq_all_bulge": 0.9524,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 26.806,
+      "mean_frac_exposed_bulge": 0.2518
+    },
+    "Q": {
+      "n_bulge_residues": 26,
+      "n_exposed_bulge": 19,
+      "contact_freq_all_bulge": 0.9615,
+      "sidechain_contact_freq_exposed": 0.9474,
+      "mean_atom_contacts_exposed": 32.895,
+      "mean_frac_exposed_bulge": 0.4033
+    },
+    "R": {
+      "n_bulge_residues": 18,
+      "n_exposed_bulge": 14,
+      "contact_freq_all_bulge": 0.8889,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 47.857,
+      "mean_frac_exposed_bulge": 0.3818
+    },
+    "S": {
+      "n_bulge_residues": 23,
+      "n_exposed_bulge": 15,
+      "contact_freq_all_bulge": 1.0,
+      "sidechain_contact_freq_exposed": 0.8667,
+      "mean_atom_contacts_exposed": 21.4,
+      "mean_frac_exposed_bulge": 0.2777
+    },
+    "T": {
+      "n_bulge_residues": 66,
+      "n_exposed_bulge": 33,
+      "contact_freq_all_bulge": 0.8939,
+      "sidechain_contact_freq_exposed": 0.8485,
+      "mean_atom_contacts_exposed": 14.879,
+      "mean_frac_exposed_bulge": 0.1959
+    },
+    "V": {
+      "n_bulge_residues": 48,
+      "n_exposed_bulge": 32,
+      "contact_freq_all_bulge": 0.9792,
+      "sidechain_contact_freq_exposed": 0.9375,
+      "mean_atom_contacts_exposed": 14.719,
+      "mean_frac_exposed_bulge": 0.2415
+    },
+    "W": {
+      "n_bulge_residues": 15,
+      "n_exposed_bulge": 9,
+      "contact_freq_all_bulge": 0.8667,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 79.556,
+      "mean_frac_exposed_bulge": 0.3211
+    },
+    "Y": {
+      "n_bulge_residues": 51,
+      "n_exposed_bulge": 45,
+      "contact_freq_all_bulge": 0.9804,
+      "sidechain_contact_freq_exposed": 1.0,
+      "mean_atom_contacts_exposed": 38.756,
+      "mean_frac_exposed_bulge": 0.3596
+    }
+  }
+}

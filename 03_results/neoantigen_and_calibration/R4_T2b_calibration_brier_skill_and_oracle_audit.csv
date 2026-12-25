@@ -1,0 +1,10 @@
+Formulation,Oracle_Status,Pooled_AUROC,Brier_Score,Reference_Constant_Brier,Brier_Skill_Score_pct,Log_Loss,ECE_8bin,Marginal_Slope,Cohort_Adjusted_Slope
+Constant: Development Global Prevalence,Zero-Oracle (Peptide-Blind),0.5,0.2223,0.2223,0.0,0.6372,0.1054,0.0,0.0
+"Legacy (Cohort, Allele) EB-Prior Composite",Zero-Oracle (Training EB),0.5244,0.2689,0.211,-27.44,0.7844,0.1627,-0.0148,-0.3224
+Uncalibrated Development-Prior Host,Zero-Oracle,0.5728,0.2241,0.2223,-0.8,0.6397,0.109,0.357,0.7405
+Constant: Training Modality Prevalence,Zero-Oracle (Peptide-Blind),0.598,0.211,0.211,0.0,0.6095,0.081,0.7856,0.9973
+Zero-Oracle Modality-Intercept + Host,Zero-Oracle,0.6188,0.2101,0.211,0.44,0.6055,0.0795,0.7645,0.7402
+Constant: Held-Out Global Prevalence,Oracle Global Prevalence (Peptide-Blind),0.5,0.2112,0.2112,0.0,0.6134,0.0,0.0,0.0
+Global-Intercept + Host,Oracle Global Prevalence,0.5728,0.2136,0.2112,-1.13,0.6171,0.0781,0.3567,0.7397
+Constant: Held-Out Assay Prevalence,Oracle Assay Prevalence (Peptide-Blind),0.6717,0.1935,0.1935,0.0,0.5705,0.0,1.0,0.9064
+Assay-Intercept + Host,Oracle Assay Prevalence Upper Bound,0.6976,0.1932,0.1935,0.14,0.5659,0.0399,1.0188,0.739

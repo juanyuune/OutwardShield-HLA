@@ -1,0 +1,10 @@
+predictor,subset,score,K_studies,n_rows,within_study_AUROC
+MHCflurry,all DEV,mhcflurry_presentation,29,2188,0.673
+MHCflurry,all DEV,munis,29,2188,0.652
+MHCflurry,all DEV,foreignness_b62,29,2188,0.502
+MHCflurry,"DEV, exact overlap removed",mhcflurry_presentation,7,588,0.737
+MHCflurry,"DEV, exact overlap removed",munis,7,588,0.677
+MHCflurry,"DEV, exact overlap removed",foreignness_b62,7,588,0.488
+MHCflurry,"DEV, peptide-only overlap removed",mhcflurry_presentation,7,573,0.731
+MHCflurry,"DEV, peptide-only overlap removed",munis,7,573,0.674
+MHCflurry,"DEV, peptide-only overlap removed",foreignness_b62,7,573,0.49

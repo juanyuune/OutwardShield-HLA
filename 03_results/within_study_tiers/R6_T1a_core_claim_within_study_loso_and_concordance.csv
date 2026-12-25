@@ -1,0 +1,7 @@
+Study_Tier,Comparison,K_Studies,N_Binders,Model1_WithinStudy_AUROC,Model1_CI95,Foreignness_WithinStudy_AUROC,Foreignness_CI95,Paired_Delta_AUROC,Paired_Delta_CI95,P_Delta_le_0,LOSO_Min_Delta,LOSO_Max_Delta,LOSO_Range,Concordant_Studies,Concordant_Fraction
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",MHCflurry-2.0 Presentation vs Swiss-Prot Foreignness,29,2188,0.6731,0.619..0.726,0.5022,0.466..0.540,0.1708,+0.099..+0.240,0.0,0.1536,0.1908,+0.154..+0.191,24,24/29
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",Official MIT MUNIS vs Swiss-Prot Foreignness,29,2188,0.6517,0.607..0.695,0.5022,0.466..0.540,0.1494,+0.088..+0.210,0.0,0.1322,0.1683,+0.132..+0.168,25,25/29
+"DEV_29_Eligible_Studies (n>=20, >=5/class)",MHCflurry-2.0 Binding Affinity vs Swiss-Prot Foreignness,29,2188,0.663,0.612..0.718,0.5022,0.466..0.540,0.1608,+0.089..+0.232,0.0,0.1457,0.1825,+0.146..+0.183,24,24/29
+"DEV_13_Large_Studies (n>=40, >=10/class)",MHCflurry-2.0 Presentation vs Swiss-Prot Foreignness,13,1259,0.6732,0.614..0.739,0.5025,0.451..0.555,0.1708,+0.083..+0.262,0.0,0.1486,0.2077,+0.149..+0.208,12,12/13
+"DEV_13_Large_Studies (n>=40, >=10/class)",Official MIT MUNIS vs Swiss-Prot Foreignness,13,1259,0.6485,0.597..0.706,0.5025,0.451..0.555,0.146,+0.071..+0.223,0.0,0.1314,0.1804,+0.131..+0.180,12,12/13
+"DEV_13_Large_Studies (n>=40, >=10/class)",MHCflurry-2.0 Binding Affinity vs Swiss-Prot Foreignness,13,1259,0.6479,0.596..0.708,0.5025,0.451..0.555,0.1454,+0.059..+0.234,0.0002,0.1262,0.1834,+0.126..+0.183,11,11/13

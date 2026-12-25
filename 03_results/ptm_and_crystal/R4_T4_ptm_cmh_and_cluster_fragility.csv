@@ -1,0 +1,5 @@
+Subset,Bulge_Lost_of_Total,AnchorAux_Lost_of_Total,Unique_PMIDs,Fisher_OR,Fisher_TwoSided_P
+All Non-Redox T-Cell WT+ Pairs,12/61,1/40,37,9.551,0.0136
+Excluding 'Other' (3/3 Bulge),9/58,1/39,34,6.98,0.0463
+Excluding 'Other' and Non-Canonical Aib,7/53,1/27,32,3.957,0.2552
+Restricted to Main-Chain Modifications Only,4/19,0/11,11,999.0,0.2679

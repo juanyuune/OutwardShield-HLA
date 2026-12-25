@@ -1,0 +1,11 @@
+# Package versions in the environment that produced the results (Python 3.11.15; listed 2026-12-23).
+# Only packages imported by the scripts in 04_code/ are pinned. MHCflurry also needs TensorFlow and Keras;
+# the environment had tensorflow 2.18.1 and keras 3.15.1.
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.17.1
+scikit-learn==1.9.0
+matplotlib==3.10.9
+torch==2.13.0
+biopython==1.85
+mhcflurry==2.3.14

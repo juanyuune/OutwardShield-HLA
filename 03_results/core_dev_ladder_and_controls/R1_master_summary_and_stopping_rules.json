@@ -1,0 +1,171 @@
+{
+  "protocol_version": "REVIEW_R1_Compliant_v1_2026-12-08",
+  "dataset_counts": {
+    "unfiltered_total_rows": 10879,
+    "exp_verified_binders_total": 6176,
+    "exp_verified_binders_dev_cv": 5407,
+    "exp_verified_binders_heldout_frozen": 769,
+    "canonical_dedup_binders_total": 4858,
+    "heldout_8mer_overlap_with_dev": 0,
+    "heldout_pmid_overlap_with_dev": 0
+  },
+  "stageA_crystal_exposure": {
+    "n_crystals": 538,
+    "n_residues": 5050,
+    "n_params": 6625,
+    "spearman_rho": 0.688,
+    "spearman_p": 0.0,
+    "pearson_r": 0.6495,
+    "fixed_pos_spearman_rho": 0.636,
+    "fixed_pos_pearson_r": 0.5186,
+    "within_bulge_spearman_rho": 0.4322,
+    "within_bulge_p": 2.9650769769139885e-132,
+    "same_peptide_diff_allele_n_pairs": 82,
+    "same_peptide_diff_allele_delta_r": -0.0433,
+    "same_peptide_diff_allele_delta_p": 0.22931516937970853,
+    "same_peptide_diff_allele_delta_rho": -0.0562
+  },
+  "retained_ladder_rungs": [
+    "R1_Context_EB",
+    "R2_Comp_Length",
+    "R3_Plus_Host",
+    "R6_Plus_Foreignness"
+  ],
+  "final_peptide_parameter_count": 35,
+  "dev_cv_final_calibrated_metrics": {
+    "mean_within_cohort_auroc": 0.5765,
+    "mean_within_cohort_auprc": 0.6755,
+    "mean_within_cohort_allele_auroc": 0.5937,
+    "n_eligible_cohort_allele_strata": 31,
+    "brier_score": 0.2707,
+    "log_loss": 0.7894,
+    "ece_10bin": 0.1429,
+    "per_cohort": {
+      "I2_HLA_Tg_Mouse_InVivo_TCell_MultiAllele": {
+        "n": 733,
+        "auroc": 0.5005,
+        "auprc": 0.4859
+      },
+      "I3_CEDAR_HLA_Tg_Mouse_Tumor_Neoantigen": {
+        "n": 374,
+        "auroc": 0.5796,
+        "auprc": 0.6753
+      },
+      "I5_CEDAR_Clinical_Patient_TIL_Neoantigen": {
+        "n": 534,
+        "auroc": 0.5852,
+        "auprc": 0.6686
+      },
+      "M6_Tetramer_TCR": {
+        "n": 2079,
+        "auroc": 0.7028,
+        "auprc": 0.7028
+      },
+      "M7_Cytokine_ICS_ELISpot": {
+        "n": 1018,
+        "auroc": 0.5292,
+        "auprc": 0.6826
+      },
+      "M8_Direct_51Cr_CTL_Lysis": {
+        "n": 669,
+        "auroc": 0.5616,
+        "auprc": 0.8376
+      }
+    }
+  },
+  "frozen_heldout_single_shot_calibrated_metrics": {
+    "mean_within_cohort_auroc": 0.582,
+    "mean_within_cohort_auprc": 0.7842,
+    "mean_within_cohort_allele_auroc": 0.606,
+    "n_eligible_cohort_allele_strata": 3,
+    "brier_score": 0.2689,
+    "log_loss": 0.7844,
+    "ece_10bin": 0.1685,
+    "per_cohort": {
+      "I2_HLA_Tg_Mouse_InVivo_TCell_MultiAllele": {
+        "n": 57,
+        "auroc": 0.6157,
+        "auprc": 0.8914
+      },
+      "I3_CEDAR_HLA_Tg_Mouse_Tumor_Neoantigen": {
+        "n": 42,
+        "auroc": 0.6912,
+        "auprc": 0.9274
+      },
+      "I5_CEDAR_Clinical_Patient_TIL_Neoantigen": {
+        "n": 145,
+        "auroc": 0.5474,
+        "auprc": 0.5802
+      },
+      "M6_Tetramer_TCR": {
+        "n": 233,
+        "auroc": 0.6251,
+        "auprc": 0.67
+      },
+      "M7_Cytokine_ICS_ELISpot": {
+        "n": 116,
+        "auroc": 0.4158,
+        "auprc": 0.7627
+      },
+      "M8_Direct_51Cr_CTL_Lysis": {
+        "n": 176,
+        "auroc": 0.5971,
+        "auprc": 0.8736
+      }
+    }
+  },
+  "canonical_dedup_heldout_metrics": {
+    "n_dedup_heldout": 631,
+    "host_only_auroc": 0.5741,
+    "comp_len_auroc": 0.5295,
+    "outwardshield_auroc": 0.5717
+  },
+  "stopping_rules_adjudication": {
+    "H1_Outward_Matters_Exposure_Controls": {
+      "passed": false,
+      "true_vs_no_exposure_delta": -0.0027,
+      "true_vs_fixed_pos_delta": -0.0041,
+      "true_vs_shuffled_delta": 0.0003,
+      "true_vs_inverted_delta": 0.0051
+    },
+    "H2_Residue_Profile_Matches_PDB_TCR_Contacts": {
+      "spearman_rho_vs_pdb_atom_contacts": -0.1963,
+      "p_value_vs_pdb_atom_contacts": 0.4068,
+      "spearman_rho_vs_hydropathy": 0.3839,
+      "p_value_vs_hydropathy": 0.0947,
+      "passed": false
+    },
+    "H3_Allele_x_Length_Shifts_Crystal_Exposure": {
+      "n_same_peptide_multi_allele_pairs": 82,
+      "leave_peptide_out_delta_pearson_r": -0.0433,
+      "leave_peptide_out_delta_p": 0.22931516937970853,
+      "passed": false
+    },
+    "H4_Modification_Suppression_Term_and_T1_Redox": {
+      "retained_in_dev_ladder": false,
+      "t1_audit": {
+        "n_total_within_pmid_pairs": 11257,
+        "n_mhc_binding_pairs": 11124,
+        "n_tcell_recognition_pairs": 133,
+        "n_nitration_tcell_pairs": 0,
+        "n_redox_rns_bulge_tcell_pairs": 8,
+        "redox_rns_bulge_abrogations": 0,
+        "redox_rns_bulge_mean_delta_posrate": -0.125,
+        "other_ptm_bulge_n": 79,
+        "other_ptm_bulge_abrogations": 12,
+        "all_ptm_bulge_vs_anchor_discordance": {
+          "bulge_rate": 0.2874,
+          "anchor_rate": 0.1,
+          "fisher_or": 3.629,
+          "fisher_two_sided_p": 0.0945
+        },
+        "stopping_rule_verdict": "TRIGGERED_NITRATION_TO_DISCUSSION_ONLY: T1 contains 0 MHC-I T-cell nitration pairs and only n=8 outward redox/RNS T-cell pairs (0 binary abrogations; mean quantitative delta = -0.125), whereas general outward PTMs show 28.7% T-cell flip vs 10.0% at anchors. Per Section H stopping rule, specific nitration/redox claims are withdrawn from the primary model and confined strictly to Discussion hypothesis."
+      }
+    },
+    "H5_Leave_One_Allele_Out_Transfer": {
+      "mean_loo_allele_auroc": 0.5653,
+      "min_loo_allele_auroc": 0.4561,
+      "passed_unseen_allele_claim": true
+    }
+  }
+}

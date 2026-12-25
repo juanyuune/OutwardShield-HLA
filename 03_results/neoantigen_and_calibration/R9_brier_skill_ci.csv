@@ -1,0 +1,4 @@
+model,reference,brier,reference_brier,skill_pct,ci_lo,ci_hi,n_studies,n_boot,seed
+Training-set cohort and allele offsets kept,training prevalence per assay type,0.2689,0.211,-27.44,-55.7,-5.8,181,2000,20261222
+Intercept-decoupled host model,training prevalence per assay type,0.2101,0.211,0.44,-4.8,4.7,181,2000,20261222
+Host model with held-out prevalence intercept,held-out prevalence per assay type,0.1932,0.1935,0.14,-4.3,3.7,181,2000,20261222

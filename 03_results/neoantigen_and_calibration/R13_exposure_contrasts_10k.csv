@@ -1,0 +1,25 @@
+set,tier,comparison,n_studies,n_binders,auroc_variant,auroc_comparator,change,ci_lo,ci_hi,p_two_sided,studies_better,n_boot,seed
+Development,29 studies,True exposure vs no exposure,29,2188,0.6185,0.6061,0.0123,-0.0038,0.0305,0.137,22,10000,20261222
+Development,29 studies,Fixed canonical profile vs no exposure,29,2188,0.6065,0.6061,0.0004,-0.0077,0.0089,0.905,13,10000,20261222
+Development,29 studies,Shuffled exposure vs no exposure,29,2188,0.6197,0.6061,0.0136,-0.0015,0.0312,0.079,17,10000,20261222
+Development,29 studies,Inverted exposure vs no exposure,29,2188,0.6055,0.6061,-0.0006,-0.0069,0.0049,0.871,14,10000,20261222
+Development,29 studies,True minus shuffled exposure,29,2188,0.6185,0.6197,-0.0013,-0.0109,0.0088,0.792,14,10000,20261222
+Development,29 studies,MHCflurry plus true exposure vs MHCflurry alone,29,2188,0.6532,0.6731,-0.0199,-0.0525,0.0111,0.236,13,10000,20261222
+Development,13 studies,True exposure vs no exposure,13,1259,0.6095,0.5981,0.0114,-0.0022,0.0276,0.105,10,10000,20261222
+Development,13 studies,Fixed canonical profile vs no exposure,13,1259,0.6017,0.5981,0.0036,-0.0053,0.0131,0.419,8,10000,20261222
+Development,13 studies,Shuffled exposure vs no exposure,13,1259,0.6131,0.5981,0.015,-0.0011,0.0331,0.067,8,10000,20261222
+Development,13 studies,Inverted exposure vs no exposure,13,1259,0.6037,0.5981,0.0056,0.0014,0.0099,0.007,9,10000,20261222
+Development,13 studies,True minus shuffled exposure,13,1259,0.6095,0.6131,-0.0036,-0.0152,0.0095,0.548,6,10000,20261222
+Development,13 studies,MHCflurry plus true exposure vs MHCflurry alone,13,1259,0.6451,0.6732,-0.0281,-0.0628,0.0017,0.068,4,10000,20261222
+Frozen,6 studies,True exposure vs no exposure,6,162,0.5659,0.5846,-0.0187,-0.0645,0.0077,0.178,2,10000,20261222
+Frozen,6 studies,Fixed canonical profile vs no exposure,6,162,0.5876,0.5846,0.003,-0.0318,0.0242,0.802,2,10000,20261222
+Frozen,6 studies,Shuffled exposure vs no exposure,6,162,0.5807,0.5846,-0.0039,-0.0378,0.0482,0.736,1,10000,20261222
+Frozen,6 studies,Inverted exposure vs no exposure,6,162,0.584,0.5846,-0.0006,-0.0249,0.022,0.909,2,10000,20261222
+Frozen,6 studies,True minus shuffled exposure,6,162,0.5659,0.5807,-0.0148,-0.056,0.0042,0.168,1,10000,20261222
+Frozen,6 studies,MHCflurry plus true exposure vs MHCflurry alone,6,162,0.5211,0.575,-0.0538,-0.1124,0.0318,0.173,1,10000,20261222
+Frozen,10 studies,True exposure vs no exposure,10,212,0.5659,0.5786,-0.0127,-0.062,0.0346,0.509,3,10000,20261222
+Frozen,10 studies,Fixed canonical profile vs no exposure,10,212,0.5768,0.5786,-0.0018,-0.0315,0.0171,0.861,3,10000,20261222
+Frozen,10 studies,Shuffled exposure vs no exposure,10,212,0.5726,0.5786,-0.0059,-0.0322,0.0288,0.619,2,10000,20261222
+Frozen,10 studies,Inverted exposure vs no exposure,10,212,0.5843,0.5786,0.0058,-0.0156,0.0344,0.638,3,10000,20261222
+Frozen,10 studies,True minus shuffled exposure,10,212,0.5659,0.5726,-0.0068,-0.0487,0.0306,0.643,2,10000,20261222
+Frozen,10 studies,MHCflurry plus true exposure vs MHCflurry alone,10,212,0.554,0.6021,-0.0481,-0.0948,0.0171,0.135,2,10000,20261222

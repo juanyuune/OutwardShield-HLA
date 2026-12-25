@@ -1,0 +1,13 @@
+tier,n_studies,n_binders,score,pooled_auroc,ci_lo,ci_hi,within_study_auroc,within_ci_lo,within_ci_hi,n_boot,seed
+29 studies,29,2188,"Foreignness (BLOSUM62), row level",0.624,0.532,0.696,0.502,0.466,0.539,2000,20261222
+29 studies,29,2188,"Foreignness (BLOSUM62), study mean only",0.645,0.535,0.729,,,,2000,20261222
+29 studies,29,2188,"Foreignness (longest exact k-mer match), row level",0.623,0.537,0.69,0.542,0.497,0.581,2000,20261222
+29 studies,29,2188,"Foreignness (longest exact k-mer match), study mean only",0.655,0.541,0.744,,,,2000,20261222
+29 studies,29,2188,"Study hit rate (oracle, uses labels)",0.807,0.728,0.858,,,,2000,20261222
+29 studies,29,2188,"MHCflurry presentation, row level",0.644,0.588,0.698,0.673,0.618,0.725,2000,20261222
+13 studies,13,1259,"Foreignness (BLOSUM62), row level",0.546,0.477,0.615,0.502,0.449,0.558,2000,20261222
+13 studies,13,1259,"Foreignness (BLOSUM62), study mean only",0.556,0.431,0.627,,,,2000,20261222
+13 studies,13,1259,"Foreignness (longest exact k-mer match), row level",0.568,0.507,0.619,0.536,0.478,0.589,2000,20261222
+13 studies,13,1259,"Foreignness (longest exact k-mer match), study mean only",0.555,0.436,0.629,,,,2000,20261222
+13 studies,13,1259,"Study hit rate (oracle, uses labels)",0.708,0.612,0.769,,,,2000,20261222
+13 studies,13,1259,"MHCflurry presentation, row level",0.631,0.578,0.699,0.673,0.614,0.741,2000,20261222

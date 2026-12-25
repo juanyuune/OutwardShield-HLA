@@ -1,0 +1,5 @@
+Tier,Studies,Rows,Score,Pooled_AUROC,WithinStudy_AUROC,WithinStudy_AP_lift,Permutation_null_mean,Permutation_null_SD,AP_lift_minus_null,N_permutations,Seed
+29_studies,29,2188,Proteome dissimilarity,0.624,0.5022,0.0265,0.027,0.0107,-0.0005,300,42
+29_studies,29,2188,MHCflurry-2.0 presentation,0.6436,0.6731,0.1771,0.0287,0.0107,0.1485,300,42
+13_studies,13,1259,Proteome dissimilarity,0.5461,0.5025,0.0346,0.0249,0.0134,0.0097,300,42
+13_studies,13,1259,MHCflurry-2.0 presentation,0.6313,0.6732,0.2052,0.0238,0.0134,0.1814,300,42
