@@ -19,7 +19,7 @@ If you reuse these tables, please credit IEDB and CEDAR and the authors of the o
 
 IEDB. Its terms-of-use page says that government information on the site is in the public domain and may be freely distributed and copied, that NIAID places no restrictions on use or distribution, and it asks for acknowledgement. The same page notes that material contributed by others may be protected by copyright. Its citation page asks users to cite both the entry authors and IEDB, and states a Creative Commons Attribution 4.0 licence. A data.gov catalogue entry lists a different licence (ODbL 1.0); we could not confirm that on IEDB's own pages.
 
-CEDAR. We did not find a separate statement of terms for CEDAR. It describes itself as a companion site to IEDB, built on the same infrastructure. We have not confirmed its terms with the CEDAR team.
+CEDAR. We did not find a separate terms-of-use page for CEDAR. Its home page carries machine-readable metadata that declares the Creative Commons Attribution 4.0 licence, the same licence that IEDB states, and the site describes itself as a companion to IEDB, built on the same infrastructure. We have not confirmed these terms with the CEDAR team.
 
 These pages were read in December 2026 from a stored copy, so the wording may have changed. Please check the current terms of each source before you reuse the tables.
 
