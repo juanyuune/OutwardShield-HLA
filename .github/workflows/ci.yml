@@ -20,32 +20,24 @@ jobs:
           python-version: "3.13"
 
       - name: Install the packages the quick check needs
-        run: python -m pip install numpy pandas scipy scikit-learn matplotlib
+        run: python -m pip install pytest numpy pandas scipy scikit-learn matplotlib
 
       - name: Compile all scripts (a SyntaxWarning fails the job)
-        run: python -W error::SyntaxWarning -m compileall -q 04_code
+        run: python -W error::SyntaxWarning -m compileall -q scripts
 
       - name: Build the working copy
-        run: python 04_code/setup_project_view.py --force
+        run: python scripts/setup_project_view.py --force
 
       - name: Check split integrity and headline numbers
         env:
           OUTSHIELD_PROJECT: ${{ github.workspace }}/_project
-          PYTHONPATH: ${{ github.workspace }}/04_code/pipeline
-        run: |
-          python 04_code/utils/verify_headline_numbers.py | tee verify.log
-          grep -q "rows all/binders/canonical: 10879 6176 4858" verify.log
-          grep -q "DEV/FROZEN: 5407 769" verify.log
-          grep -q "PMID overlap: 0" verify.log
-          grep -q "8-mer overlap: 0" verify.log
-          grep -q "Tier n>=20,>=5/class: K=29 n=2188" verify.log
-          grep -Eq "mhcflurry_presentation +pooled 0\.644 +within-study n-weighted 0\.673" verify.log
-          grep -Eq "foreignness_b62 +pooled 0\.624 +within-study n-weighted 0\.502" verify.log
+          PYTHONPATH: ${{ github.workspace }}/scripts/pipeline
+        run: pytest -q tests
 
       - name: Regenerate the exposure contrasts and compare with the shipped file
         env:
           OUTSHIELD_PROJECT: ${{ github.workspace }}/_project
-          PYTHONPATH: ${{ github.workspace }}/04_code/pipeline
+          PYTHONPATH: ${{ github.workspace }}/scripts/pipeline
         run: |
-          python 04_code/pipeline/r13_step1_exposure_contrasts_10k.py
-          git diff --exit-code -- 03_results/neoantigen_and_calibration/R13_exposure_contrasts_10k.csv
+          python scripts/pipeline/r13_step1_exposure_contrasts_10k.py
+          git diff --exit-code -- results/neoantigen_and_calibration/R13_exposure_contrasts_10k.csv

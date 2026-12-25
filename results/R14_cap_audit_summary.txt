@@ -1,0 +1,9 @@
+records: 10879
+allele-class combinations in the five thinned classes: 41
+combinations at or within 3% of cap: 18
+share of all records in those combinations: 0.590
+verified positive rate 0.605; other 0.402
+MH odds ratio (all; strata = class x allele): 2.48 (2.25 to 2.74)
+MH odds ratio (without 51Cr; strata = class x allele): 2.76 (2.49 to 3.07)
+51Cr positive rate: verified 0.824; other 0.824
+cytokine class alleles with exactly 45.0% positives: 7 of 9

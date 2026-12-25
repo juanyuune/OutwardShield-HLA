@@ -18,24 +18,27 @@ Among six single-substitution variants on paired mutant and wild-type peptides, 
 
 | Folder | Contents |
 |---|---|
-| `01_figures/` | Vector figures (pdf, svg, png) |
-| `02_data/` | Derived datasets (8 CSV files) and `DATA_DICTIONARY.md` |
-| `03_results/` | Result tables and master summaries |
-| `04_code/pipeline/` | Analysis scripts and `RUN_ORDER.md` |
-| `04_code/figures/` | Figure scripts |
-| `04_code/utils/` | Checks, controls and sensitivity analyses |
-| `04_code/weights/` | Frozen Stage-A exposure model (SHA-256 `e4c45f98c165d5285b7efff24d9ee2af5bf83af8a0b9ecc28ed928b17d2e9f1f`; check with `04_code/utils/check_stageA_weights.py`) |
+| `data/` | Derived datasets (8 CSV files), `DATA_DICTIONARY.md` and `DATA_SOURCES.md` |
+| `results/` | Result tables and master summaries |
+| `figures/` | Vector figures (pdf, svg, png) |
+| `scripts/pipeline/` | Analysis scripts |
+| `scripts/figures/` | Figure scripts |
+| `scripts/utils/` | Checks, controls and sensitivity analyses |
+| `scripts/weights/` | Frozen Stage-A exposure model (SHA-256 `e4c45f98c165d5285b7efff24d9ee2af5bf83af8a0b9ecc28ed928b17d2e9f1f`; check with `scripts/utils/check_stageA_weights.py`) |
+| `docs/` | `RUN_ORDER.md`: order of the scripts and environment variables |
+| `tests/` | `pytest` checks of the headline numbers and the repository structure |
 
 Some file and column names use earlier terms: "foreignness" means proteome dissimilarity, "host" means MHCflurry presentation, and "rung" means a step of the nine-step model series. They are kept so that scripts and result files match.
 
 ## Quick check (no raw data needed)
 
 ```bash
-python 04_code/setup_project_view.py --force      # builds a disposable _project/ working copy
-export OUTSHIELD_PROJECT=$PWD/_project PYTHONPATH=$PWD/04_code/pipeline
-python 04_code/utils/verify_headline_numbers.py   # runs in seconds
-python 04_code/pipeline/r8_step1_bidirectional_dissociation_and_tier_cis.py
-python 04_code/pipeline/r13_step1_exposure_contrasts_10k.py
+python scripts/setup_project_view.py --force      # builds a disposable _project/ working copy
+export OUTSHIELD_PROJECT=$PWD/_project PYTHONPATH=$PWD/scripts/pipeline
+python scripts/utils/verify_headline_numbers.py   # runs in seconds
+pytest -q tests                                   # needs pytest, numpy, pandas, scikit-learn
+python scripts/pipeline/r8_step1_bidirectional_dissociation_and_tier_cis.py
+python scripts/pipeline/r13_step1_exposure_contrasts_10k.py
 ```
 
 - The first check should report no study or 8-mer overlap between the development and held-out sets. On the 29-study tier, it should show MHCflurry presentation at 0.644 pooled and 0.673 within study, and proteome dissimilarity at 0.624 pooled and 0.502 within study.
@@ -50,17 +53,17 @@ python 04_code/pipeline/r13_step1_exposure_contrasts_10k.py
 | Pipeline steps 1 to 3 (building the datasets, crystal structure features, Stage-A training) | No. They need raw inputs that are not shipped: IEDB and CEDAR exports, the UniProt Swiss-Prot FASTA, PDB structures and an ESM cache |
 | MUNIS and SwiftMHC scores | Read from precomputed files. No wrapper code is shipped |
 
-See `04_code/pipeline/RUN_ORDER.md` for the order and the environment variables (`OUTSHIELD_PROJECT`, `OUTSHIELD_EXTERNAL`, `OUTSHIELD_FLURRY_PY`).
+See `docs/RUN_ORDER.md` for the order and the environment variables (`OUTSHIELD_PROJECT`, `OUTSHIELD_EXTERNAL`, `OUTSHIELD_FLURRY_PY`).
 
-Scripts import each other by their file names, so do not rename them. The table-text generators (`r2_step4`, `r4_step2`, `r5_step2`) contain wording from earlier drafts and are kept for provenance. Use the result files in `03_results/` as the source of numbers.
+Scripts import each other by their file names, so do not rename them. The table-text generators (`r2_step4`, `r4_step2`, `r5_step2`) contain wording from earlier drafts and are kept for provenance. Use the result files in `results/` as the source of numbers.
 
 ## Data
 
-The datasets in `02_data/` are derived from public records in IEDB, CEDAR, the RCSB Protein Data Bank, UniProtKB and IPD-IMGT/HLA. Columns and row counts are described in `02_data/DATA_DICTIONARY.md`. The tables hold derived records (allele, peptide, outcome, the PubMed ID of the source study and computed columns), not raw database exports. Sources, how to credit them and the reuse terms we found are in `02_data/DATA_SOURCES.md`. If you reuse the tables, please credit IEDB, CEDAR and the authors of the original studies. The IEDB and CEDAR export versions and dates were not recorded when the data were built. The licence below applies to the code only.
+The datasets in `data/` are derived from public records in IEDB, CEDAR, the RCSB Protein Data Bank, UniProtKB and IPD-IMGT/HLA. Columns and row counts are described in `data/DATA_DICTIONARY.md`. The tables hold derived records (allele, peptide, outcome, the PubMed ID of the source study and computed columns), not raw database exports. Sources, how to credit them and the reuse terms we found are in `data/DATA_SOURCES.md`. If you reuse the tables, please credit IEDB, CEDAR and the authors of the original studies. The IEDB and CEDAR export versions and dates were not recorded when the data were built. The licence below applies to the code only.
 
 ## Software versions
 
-Package versions are listed in `requirements.txt` (Python 3.11.15). The MHCflurry models are downloaded separately with `mhcflurry-downloads`. The stored MHCflurry scores are consistent with MHCflurry download release 2.3.0 (versions 2.3.14 and 2.5.45 of the package reproduce them); the exact release behind them is not proven. The predictor-overlap check (`04_code/utils/predictor_overlap.py`, `predictor_overlap_followup.py`) matches binders against the curated training tables of MHCflurry download release 2.3.0 (`mhcflurry-downloads fetch data_curated`; the tables read are `curated_training_data.csv.bz2`, `.affinity`, `.mass_spec`, `.no_additional_ms` and `ms.by_pmid.csv.bz2`). It covers MHCflurry only; overlap with the MUNIS training data was not measured.
+Package versions are listed in `requirements.txt` (Python 3.11.15). The MHCflurry models are downloaded separately with `mhcflurry-downloads`. The stored MHCflurry scores are consistent with MHCflurry download release 2.3.0 (versions 2.3.14 and 2.5.45 of the package reproduce them); the exact release behind them is not proven. The predictor-overlap check (`scripts/utils/predictor_overlap.py`, `predictor_overlap_followup.py`) matches binders against the curated training tables of MHCflurry download release 2.3.0 (`mhcflurry-downloads fetch data_curated`; the tables read are `curated_training_data.csv.bz2`, `.affinity`, `.mass_spec`, `.no_additional_ms` and `ms.by_pmid.csv.bz2`). It covers MHCflurry only; overlap with the MUNIS training data was not measured.
 
 ## Licence and citation
 
